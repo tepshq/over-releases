@@ -1,0 +1,10 @@
+{
+  "version": "0.6.3",
+  "pub_date": "2026-12-17T08:19:03Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMm9Sanl4dXBscWt2UVRNbnl3ZVVXTkFBcFNuQVpnZzZVN1B5c240VGMwSk5WMnY3OGd2d1F2VFpYMnF0TWpWekxYL05LNzZQQ0dkSlNCWFFzLy9mTmJkNG51K2pMY0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk1NTM4CWZpbGU6T3Zlci5hcHAudGFyLmd6CXZlcnNpb246MC42LjMKZDhiOFk5Vk9xakRLeGhkcFJNdThHbWt6ditQSDREZEhQdGtCQkF0M2IzbmJoSHNvNTV0MnkvNlBLSVk0azNMbnJoUXFML3EvMG0ydnhRaUI0YnM2Q0E9PQo=",
+      "url": "https://raw.githubusercontent.com/tepshq/over-releases/main/Over_0.6.3_aarch64.app.tar.gz"
+    }
+  }
+}
